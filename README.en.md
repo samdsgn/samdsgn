@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-Saint Petersburg, working remotely. For seven years I have been building and running my own service in production: infrastructure, automation, Telegram bots with payments. Everything below is code that runs and earns money, not coursework.
+Saint Petersburg, working remotely. Seven years in development and operations: server infrastructure, automation, Telegram bots with payments. Several production projects along the way, from small bots to a paid service with monitoring. Everything below is code that runs, not coursework.
 
 ## What I do
 
@@ -23,7 +23,7 @@ Saint Petersburg, working remotely. For seven years I have been building and run
 | [**gs2txt**](https://github.com/samdsgn/gs2txt) | Voice and video to text: no server-side load, a lean MVP |
 | [**weather-bot**](https://github.com/samdsgn/weather-bot) | Weather and 5-day forecast, daily digests with jobs restored from SQLite |
 
-The commercial service with payments and customer data is not published: it holds payment-provider keys and personal data. I walk through its logic and architecture on a call or in a live test.
+Commercial projects with payments and customer data are not published publicly: payment-provider keys and personal data. I show the code and architecture on request — temporary repository access or a written walkthrough, module by module. A take-home test is fine.
 
 ## Contact
 
