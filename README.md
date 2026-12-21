@@ -14,6 +14,7 @@
 
 | Проект | Что внутри |
 |---|---|
+| [**infra-monitor**](https://github.com/samdsgn/infra-monitor) | Мониторинг инфраструктуры на стандартной библиотеке: http/tcp/tls/heartbeat, алерты в Telegram с дебаунсом, повторами и тихими часами, изоляция прогонов, systemd-таймеры, тесты |
 | [**naile_bot**](https://github.com/samdsgn/naile_bot) | Бот записи для nail-студии: FSM из 7 шагов, кабинет клиента, админка с расписанием и галереей, напоминания за 24 ч и 2 ч. ~4 900 строк, тесты, Docker |
 | [**remind_me_bot**](https://github.com/samdsgn/remind_me_bot) | Напоминания на естественном языке («завтра 10:00 позвонить маме»), повторы, откладывание, часовые пояса, экспорт. aiogram 3 + APScheduler |
 | [**cryptoallert_bot**](https://github.com/samdsgn/cryptoallert_bot) | Алерты по цене и проценту изменения, три биржи (Binance/Bybit/OKX), свечные графики через matplotlib, три уровня защиты от спама |
